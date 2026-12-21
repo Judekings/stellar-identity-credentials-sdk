@@ -68,6 +68,8 @@ pr-110.md
 # Test snapshots
 **/__snapshots__/
 *.snap
+testsnapshot
+**/testsnapshot/
 
 # Build artifacts
 dist/
